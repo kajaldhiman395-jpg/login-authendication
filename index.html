@@ -7,60 +7,59 @@
   <title>Login Page</title>
   <style>
     body {
+      margin: 0;
+      padding: 0;
       font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #667eea, #d3d9e3);
+      background: linear-gradient(135deg, #667eea, #764ba2);
       height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
-      margin: 0;
     }
 
-    .login-container {
-      background: #fff;
+    .login-box {
+      background: white;
       padding: 40px;
-      border-radius: 12px;
-      box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
-      width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+      width: 300px;
       text-align: center;
     }
 
-    .login-container h2 {
+    .login-box h2 {
       margin-bottom: 20px;
       color: #333;
     }
 
-    .login-container input {
+    .login-box input {
       width: 100%;
-      padding: 12px;
+      padding: 10px;
       margin: 10px 0;
       border: 1px solid #ccc;
-      border-radius: 8px;
-      font-size: 16px;
+      border-radius: 5px;
     }
 
-    .login-container button {
+    .login-box button {
       width: 100%;
-      padding: 12px;
+      padding: 10px;
       background: #667eea;
-      color: #fff;
       border: none;
-      border-radius: 8px;
-      font-size: 18px;
+      color: white;
+      font-size: 16px;
+      border-radius: 5px;
       cursor: pointer;
-      transition: 0.3s;
     }
 
-    .login-container button:hover {
-      background: #5a67d8;
+    .login-box button:hover {
+      background: #5563c1;
     }
 
-    .login-container p {
+    .login-box p {
       margin-top: 15px;
       font-size: 14px;
     }
 
-    .login-container a {
+    .login-box a {
       color: #667eea;
       text-decoration: none;
     }
@@ -68,14 +67,14 @@
 </head>
 
 <body>
-  <div class="login-container">
+  <div class="login-box">
     <h2>Login</h2>
-    <form action="/login" method="POST">
-      <input type="text" name="username" placeholder="Enter Username" required>
-      <input type="password" name="password" placeholder="Enter Password" required>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
       <button type="submit">Login</button>
+      <p>Don't have an account? <a href="#">Sign Up</a></p>
     </form>
-    <p>Don’t have an account? <a href="#">Register</a></p>
   </div>
 </body>
 
